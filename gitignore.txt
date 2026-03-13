@@ -1,0 +1,57 @@
+############################
+# Vivado Generated Files
+############################
+
+# Vivado runs
+*.runs/
+*.cache/
+*.gen/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.xsim/
+*.jou
+*.log
+*.str
+*.wdb
+
+# Vivado project backup
+*.backup/
+*.tmp/
+
+# Xilinx internal
+.Xil/
+
+# Simulation artifacts
+*.pb
+*.wcfg
+*.vcd
+
+############################
+# Build / Output Files
+############################
+
+*.bit
+*.bin
+*.ltx
+*.dcp
+
+############################
+# OS Files
+############################
+
+.DS_Store
+Thumbs.db
+
+############################
+# VS Code
+############################
+
+.vscode/
+
+############################
+# Other temporary files
+############################
+
+*~
+
